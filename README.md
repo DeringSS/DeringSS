@@ -8,9 +8,9 @@ Estudiante de **Ingeniería en TI en Costa Rica** y **Desarrollador Web Full Sta
 
 ## Stack principal
 
-- **Frontend:** JavaScript, React, Vite, Tailwind CSS, Astro, HTML5, CSS3
+- **Frontend:** JavaScript, TypeScript, React, Vite, Tailwind CSS, HTML5, CSS3
 - **Backend:** Node.js, Express, APIs REST, Zod, Helmet, autenticación JWT
-- **Bases de datos y Cloud:** PostgreSQL, Supabase (Auth, RLS, Storage), Vercel, Cloudflare Pages, Git/GitHub
+- **Bases de datos y Cloud:** PostgreSQL, Supabase (Auth, RLS, Storage), Vercel, Git/GitHub
 
 ---
 
